@@ -1,4 +1,4 @@
-# claude-setup
+# skills-claude
 
 My Claude Code setup: design and motion skills plus global instructions, installable on any
 machine in one step.
@@ -7,21 +7,21 @@ machine in one step.
 
 Tell Claude Code on the new machine:
 
-> Clone https://github.com/carlosaaraujo/claude-setup into a temp folder and run its installer
+> Clone https://github.com/carlosaaraujo/skills-claude into a temp folder and run its installer
 > (`install.ps1` on Windows, `install.sh` on macOS/Linux). Then tell me what it installed.
 
 Or by hand:
 
 ```powershell
 # Windows
-git clone https://github.com/carlosaaraujo/claude-setup "$env:TEMP\claude-setup"
-powershell -ExecutionPolicy Bypass -File "$env:TEMP\claude-setup\install.ps1"
+git clone https://github.com/carlosaaraujo/skills-claude "$env:TEMP\skills-claude"
+powershell -ExecutionPolicy Bypass -File "$env:TEMP\skills-claude\install.ps1"
 ```
 
 ```bash
 # macOS / Linux
-git clone https://github.com/carlosaaraujo/claude-setup /tmp/claude-setup
-bash /tmp/claude-setup/install.sh
+git clone https://github.com/carlosaaraujo/skills-claude /tmp/skills-claude
+bash /tmp/skills-claude/install.sh
 ```
 
 Then start a new Claude Code session.
